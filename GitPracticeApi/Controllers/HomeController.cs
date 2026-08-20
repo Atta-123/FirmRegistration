@@ -21,6 +21,13 @@ namespace GitPracticeApi.Controllers
             return View();
         }
 
+        [HttpPost]
+
+        public IActionResult Register1()
+        {
+            return View();
+        }
+
         public IActionResult Privacy()
         {
             return View();
